@@ -1,0 +1,11 @@
+C:\Users\79678\Desktop\pr13_2_Giniyatullina\pr13_2_Giniyatullina\bin\Debug\pr13_2_Giniyatullina.exe.config
+C:\Users\79678\Desktop\pr13_2_Giniyatullina\pr13_2_Giniyatullina\bin\Debug\pr13_2_Giniyatullina.exe
+C:\Users\79678\Desktop\pr13_2_Giniyatullina\pr13_2_Giniyatullina\bin\Debug\pr13_2_Giniyatullina.pdb
+C:\Users\79678\Desktop\pr13_2_Giniyatullina\pr13_2_Giniyatullina\obj\Debug\pr13_2_Giniyatullina.csproj.AssemblyReference.cache
+C:\Users\79678\Desktop\pr13_2_Giniyatullina\pr13_2_Giniyatullina\obj\Debug\pr13_2_Giniyatullina.Form1.resources
+C:\Users\79678\Desktop\pr13_2_Giniyatullina\pr13_2_Giniyatullina\obj\Debug\pr13_2_Giniyatullina.Properties.Resources.resources
+C:\Users\79678\Desktop\pr13_2_Giniyatullina\pr13_2_Giniyatullina\obj\Debug\pr13_2_Giniyatullina.csproj.GenerateResource.cache
+C:\Users\79678\Desktop\pr13_2_Giniyatullina\pr13_2_Giniyatullina\obj\Debug\pr13_2_Giniyatullina.csproj.CoreCompileInputs.cache
+C:\Users\79678\Desktop\pr13_2_Giniyatullina\pr13_2_Giniyatullina\obj\Debug\pr13_2_Giniyatullina.exe
+C:\Users\79678\Desktop\pr13_2_Giniyatullina\pr13_2_Giniyatullina\obj\Debug\pr13_2_Giniyatullina.pdb
+C:\Users\79678\Desktop\pr13_2_Giniyatullina\pr13_2_Giniyatullina\obj\Debug\pr13_2_Giniyatullina.exe.config
